@@ -1,6 +1,6 @@
 
 //导入数据库模块
-const db = require('../db/index.js')
+const db = require('../db/index.js') 
 
 // 注册新用户处理函数
 exports.details = (req, res) => {
